@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: exam
+  mvc:
+    view:
+      prefix: /view/
+      suffix: .jsp
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/SB_AM
+    username: root
+    password: 
+server:
+  port: 8081
