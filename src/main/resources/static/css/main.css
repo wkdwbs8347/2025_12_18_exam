@@ -1,0 +1,63 @@
+@charset "UTF-8";
+
+body, ul, li {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+a {
+	text-decoration: none;
+	color: inherit;
+}
+
+.menu {
+	text-align: center;
+}
+
+.menubar {
+	display: flex;
+	justify-content: end;
+	border: 1px solid;			
+}
+
+a {
+	padding: 10px;
+}
+
+.table {
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.tableBox {
+	margin-top: 20px;
+}
+
+h1 {
+	text-align: center;
+}
+
+.btnBox {
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 16px;
+  text-decoration: none;
+  border: 1px solid;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.backBtnBox {
+	display: inline-block;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+table, th, td {
+	border: 1px solid;
+}
